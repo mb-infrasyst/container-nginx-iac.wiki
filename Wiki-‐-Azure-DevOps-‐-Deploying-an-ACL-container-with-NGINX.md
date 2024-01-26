@@ -7,6 +7,8 @@ In this project, we are focusing on the deployment of a web application using Te
 Description: Begin by creating and editing your Terraform configuration files in Visual Studio Code. This phase involves writing and refining the Terraform code that defines your infrastructure.
 ![image](https://github.com/mb-infrasyst/container-nginx-iac/assets/45152194/71ada77a-298c-4db5-bd6a-ee03d2c19466)
 
+2. Continuous Integration (CI) Verification in Azure DevOps <br>
+Description: Ensure the CI pipeline in Azure DevOps functions seamlessly. The code undergoes a thorough check for secrets using GitGuardian.
 ![image](https://github.com/mb-infrasyst/container-nginx-iac/assets/45152194/4e06bdc9-782a-46af-9b80-f0965a6f7760)
 
 ![image](https://github.com/mb-infrasyst/container-nginx-iac/assets/45152194/140a1888-c500-47b9-acce-2d6ca0f2afea)
