@@ -11,6 +11,8 @@ Description: Begin by creating and editing your Terraform configuration files in
 Description: Ensure the CI pipeline in Azure DevOps functions seamlessly. The code undergoes a thorough check for secrets using GitGuardian.
 ![image](https://github.com/mb-infrasyst/container-nginx-iac/assets/45152194/4e06bdc9-782a-46af-9b80-f0965a6f7760)
 
+3. Continuous Deployment (CD) Verification and Nginx Server Deployment <br>
+Description: Confirm successful execution of the CD pipeline in Azure DevOps and the subsequent deployment of the WebApp to the Nginx server on the Azure Container Instance.
 ![image](https://github.com/mb-infrasyst/container-nginx-iac/assets/45152194/140a1888-c500-47b9-acce-2d6ca0f2afea)
 
 ![image](https://github.com/mb-infrasyst/container-nginx-iac/assets/45152194/f4dab4c2-1349-4544-9e0c-d9463a05bef3)
