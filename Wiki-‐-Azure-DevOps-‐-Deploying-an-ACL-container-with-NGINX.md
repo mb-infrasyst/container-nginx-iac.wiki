@@ -1,4 +1,7 @@
-Welcome to the container-nginx-iac wiki!
+### Welcome to the container-nginx-iac wiki!
+
+Introduction: <br>
+In this project, we are focusing on the deployment of a web application using Terraform for infrastructure as code (IaC). The process is streamlined through an Azure DevOps CI/CD pipeline, targeting deployment to an Azure Container Instance (ACI). This approach combines technical proficiency with practical efficiency, ensuring our application is built and maintained in a cloud environment that prioritizes agility, security, and scalability.
 
 
 ![image](https://github.com/mb-infrasyst/container-nginx-iac/assets/45152194/71ada77a-298c-4db5-bd6a-ee03d2c19466)
