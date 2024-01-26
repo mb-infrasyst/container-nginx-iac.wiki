@@ -3,7 +3,7 @@
 Introduction: <br>
 In this project, we are focusing on the deployment of a web application using Terraform for infrastructure as code (IaC). The process is streamlined through an Azure DevOps CI/CD pipeline, targeting deployment of an NGINX web server to an Azure Container Instance (ACI). This approach combines technical proficiency with practical efficiency, ensuring our application is built and maintained in a cloud environment that prioritizes agility, security, and scalability.
 
-1. Code Preparation in Visual Studio Code
+1. Code Preparation in Visual Studio Code <br>
 Description: Begin by creating and editing your Terraform configuration files in Visual Studio Code. This phase involves writing and refining the Terraform code that defines your infrastructure.
 ![image](https://github.com/mb-infrasyst/container-nginx-iac/assets/45152194/71ada77a-298c-4db5-bd6a-ee03d2c19466)
 
