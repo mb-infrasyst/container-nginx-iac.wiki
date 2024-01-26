@@ -15,6 +15,7 @@ Description: Ensure the CI pipeline in Azure DevOps functions seamlessly. The co
 Description: Confirm successful execution of the CD pipeline in Azure DevOps and the subsequent deployment of the WebApp to the Nginx server on the Azure Container Instance.
 ![image](https://github.com/mb-infrasyst/container-nginx-iac/assets/45152194/140a1888-c500-47b9-acce-2d6ca0f2afea)
 
+5. Deployment Validation <br>
+Description: Review and confirm the Azure Container Instance configuration, and the Ngnix server is running on the container.
 ![image](https://github.com/mb-infrasyst/container-nginx-iac/assets/45152194/f4dab4c2-1349-4544-9e0c-d9463a05bef3)
-
-![image](https://github.com/mb-infrasyst/container-nginx-iac/assets/45152194/a57bdd3e-ef6b-421a-be6f-863fb197e54e)
+&nbsp;&nbsp;&nbsp;&nbsp;![image](https://github.com/mb-infrasyst/container-nginx-iac/assets/45152194/a57bdd3e-ef6b-421a-be6f-863fb197e54e)
