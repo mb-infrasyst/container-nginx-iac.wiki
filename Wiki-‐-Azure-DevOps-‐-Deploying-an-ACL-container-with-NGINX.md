@@ -19,3 +19,6 @@ Description: Confirm successful execution of the CD pipeline in Azure DevOps and
 Description: Review and confirm the Azure Container Instance configuration, and the Ngnix server is running on the container.
 ![image](https://github.com/mb-infrasyst/container-nginx-iac/assets/45152194/f4dab4c2-1349-4544-9e0c-d9463a05bef3)
 &nbsp;&nbsp;&nbsp;&nbsp;![image](https://github.com/mb-infrasyst/container-nginx-iac/assets/45152194/a57bdd3e-ef6b-421a-be6f-863fb197e54e)
+
+Conclusion: <br>
+Successfully deploying our web application using Terraform and Azure DevOps CI/CD pipelines demonstrates our commitment to both technical excellence and operational efficiency. By leveraging Terraform for Infrastructure as Code, we have laid a robust foundation for scalable, repeatable, and manageable infrastructure management. Integrating this with Azure DevOps ensures a seamless, automated process for continuous integration and delivery. This approach not only optimizes our deployment to Azure Container Instances but also aligns perfectly with modern cloud-native practices, ensuring agility, security, and scalability. As we move forward, this framework will enable us to swiftly adapt to changing requirements while maintaining high standards of reliability and performance.
